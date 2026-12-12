@@ -60,7 +60,7 @@
   <div class="doc-head">
       <div class="eyebrow">— LEGAL</div>
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Bleek Vision LLC &nbsp;·&nbsp; Effective November 29, 2026</p>
+      <p class="legal-meta">Bleek Vision LLC &nbsp;·&nbsp; Effective December 12, 2026</p>
   </div>
 
     <div class="legal-body">
@@ -75,11 +75,12 @@
         <span class="legal-app-tag">FOCUS//DECK</span>
         <span class="legal-app-tag">UNCONTAINED</span>
         <span class="legal-app-tag">GO, BOBBY, GO! ROAD TRIP</span>
+        <span class="legal-app-tag">SHABOING BEEF</span>
       </div>
-      <p>All four are designed with privacy as a core principle. Bleek Vision LLC does not sell or rent your personal information to anyone. FOCUS//DECK, UNCONTAINED, and Go, Bobby, Go! Road Trip collect no data and show <strong>Data Not Collected</strong> on their App Store privacy labels. MadWeather is the exception. It is free with ads and uses Google services, so it does collect some data. The only data that leaves MadWeather for advertising goes through Google's ad software. Its section below explains what, why, and who receives it. MadWeather for Android uses different services from the iPhone app, so it has <a href="#madweather-android">its own section</a>.</p>
+      <p>All five are designed with privacy as a core principle. Bleek Vision LLC does not sell or rent your personal information to anyone. FOCUS//DECK, UNCONTAINED, and Go, Bobby, Go! Road Trip collect no data and show <strong>Data Not Collected</strong> on their App Store privacy labels. MadWeather is the exception. It is free with ads and uses Google services, so it does collect some data. The only data that leaves MadWeather for advertising goes through Google's ad software. Its section below explains what, why, and who receives it. MadWeather for Android uses different services from the iPhone app, so it has <a href="#madweather-android">its own section</a>. Shaboing Beef has no ads and no analytics, but its friend rooms run on Unity's online services, so <a href="#shaboing-beef">its section</a> lists what those receive.</p>
 
       <h3>Our Commitment</h3>
-      <p>FOCUS//DECK, UNCONTAINED, and Go, Bobby, Go! Road Trip are built only on Apple's own frameworks. They contain no third-party SDKs, analytics, crash reporters, or ad networks, and their data stays on your device or with Apple. MadWeather is the one exception: it includes Google's advertising and analytics software, and newer versions use Google's Firebase to sign you in. For every app, Bleek Vision LLC names each outside service that receives your data and explains what it receives.</p>
+      <p>FOCUS//DECK, UNCONTAINED, and Go, Bobby, Go! Road Trip are built only on Apple's own frameworks. They contain no third-party SDKs, analytics, crash reporters, or ad networks, and their data stays on your device or with Apple. MadWeather is the one exception: it includes Google's advertising and analytics software, and newer versions use Google's Firebase to sign you in. Shaboing Beef is built with the Unity game engine and uses Unity's online services only to connect phones in a friend room. For every app, Bleek Vision LLC names each outside service that receives your data and explains what it receives.</p>
 
       <h3 id="madweather">MadWeather for iPhone</h3>
       <p>MadWeather is free and supported by ads. Bleek Vision LLC does not run its own servers for MadWeather. The app sends data directly to Apple, Google, IQAir, and the MTA, as described below. We can see the reports Google prepares from the app's analytics and ad data, and, once a later version adds Firebase sign-in, the list of accounts. This section describes MadWeather 8.3. If you are on an earlier version, some details differ, including how consent works, so please update.</p>
@@ -188,6 +189,27 @@
       <p>The app asks for two optional permissions, both used only on the device. Location (while using the app) is read solely to learn how fast the car is moving so that Bobby runs at the same pace; positions are never stored, logged, or transmitted. The camera, in the optional AR mode, shows the road outside the window behind the game; frames are displayed live and never recorded or saved. Declining either permission leaves the game fully playable on its illustrated scenes.</p>
       <p>What stays on your device: your settings, the stickers your child has earned, the best score, and the total miles ridden. Deleting the app removes all of it. Grown-up settings sit behind a parental gate.</p>
       <p>Children's privacy: the app is directed to children, and we do not knowingly collect, use, or disclose personal information from anyone, including children under 13, in line with COPPA and Apple's Kids Category requirements. Questions can go to <a href="mailto:malik@bleekvision.com">malik@bleekvision.com</a>.</p>
+
+      <h3 id="shaboing-beef">Shaboing Beef</h3>
+      <p>Shaboing Beef is a paid game for iPhone and Android with no ads, no in-app purchases, no accounts, and no analytics. Bleek Vision LLC runs no servers for it and receives no data from it. Playing solo against the bots works offline and sends nothing. Data leaves your phone only when you host or join a friend room, and then it goes to Unity Technologies, whose online services connect the phones in the room. This section describes Shaboing Beef 1.0.</p>
+
+      <p><strong>Friend rooms (Unity).</strong> To host or join a room, the game uses three Unity services:</p>
+      <ul>
+        <li><strong>Unity Authentication</strong> signs your phone in anonymously. It creates a random player ID. It is not tied to your name, email, phone number, or any account, and the game never asks for them. Unity's sign-in software may also report crash information about itself.</li>
+        <li><strong>Unity Relay</strong> carries the match between the phones in the room. It receives your IP address, which it uses to estimate your general region and pick the nearest server, your player ID, the game traffic itself (movement, throws, the character you picked, and scores), and information about connection quality.</li>
+        <li><strong>Unity Lobby</strong> holds the private room code and the list of players in the room. It receives your player ID, your general region, and diagnostic information.</li>
+      </ul>
+      <p>Rooms are private: only people you give the room code to can join. There is no chat, voice, or player name. All of this traffic is encrypted. Unity says it keeps the player ID and IP address for up to 30 days. Unity uses this data to run the rooms, as described in <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity's Game Player and App User Privacy Policy</a>. Bleek Vision LLC does not receive it. Unity's engine statistics are turned off in Shaboing Beef.</p>
+
+      <p><strong>What stays on your phone.</strong> Your settings, the character you picked, your bot settings, your first-run progress, and a small record the game uses to decide when to ask for a rating (the day you first played, how many matches you finished, and when it last asked). The replays shown on the in-game billboards are made from the match on your phone, kept only in memory, and never saved or sent. Deleting the game removes all of it.</p>
+
+      <p><strong>Ratings and the purchase.</strong> The game may ask once in a while, after a finished match, whether you want to rate it. The rating window is Apple's or Google Play's own, and your rating goes to them. Apple or Google Play processes the purchase of the game. Bleek Vision LLC receives only their aggregate sales reports and never sees your payment details or your account.</p>
+
+      <p><strong>Permissions.</strong> Shaboing Beef does not use your location services, camera, microphone, contacts, or photos, and it does not ask to track you.</p>
+
+      <p><strong>Deleting your data.</strong> Deleting the game removes everything it stored on your phone. The player ID is random and not linked to you, so we cannot find one person's records, and Unity deletes it after 30 days. Email us and we will do what we can.</p>
+
+      <p><strong>Children.</strong> Shaboing Beef is not directed to children under 13, and Bleek Vision LLC does not knowingly collect personal information from them. If you believe a child has given us personal information, email us and we will delete it.</p>
 
       <h3>Contact</h3>
       <p>Questions about this policy can be directed to <a href="mailto:malik@bleekvision.com">malik@bleekvision.com</a>. We will respond within 30 days.</p>
