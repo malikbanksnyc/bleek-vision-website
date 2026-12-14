@@ -268,3 +268,16 @@ img { max-width: 100%; }
 .shell { position: relative; overflow: hidden; }
 /* Cipher's grid items must be allowed to shrink below their content width on phones. */
 .cipher-page [class*="__inner"] > *, .cipher-page .cipher-hero > * { min-width: 0; }
+
+/* ─── Shaboing Beef feature: landscape reel beside the copy ─── */
+.sbf { margin: 0; }
+.sbf__frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; background: #F6E7C1; border: 1px solid var(--rule-hi); }
+.sbf__video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sbf__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.sbf__ctas .feature__cta { margin-top: 0; }
+@media (min-width: 821px) {
+  .feature--wide { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; }
+}
+@media (max-width: 560px) {
+  .sbf__ctas .feature__cta { flex: 1 1 100%; }
+}
