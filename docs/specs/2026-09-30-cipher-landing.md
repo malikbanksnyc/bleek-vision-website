@@ -87,7 +87,7 @@ Every message the form and the confirm link can show is in Voice and lore → Fo
 
 ## Build tasks for Claude Code
 
-Repo: `zerobleek/bleek-vision-website` (a local copy is at `~/bleek-vision-website`). It is plain HTML and CSS deployed as a Cloudflare Worker with static assets; today `wrangler.jsonc` has no `main`, so there is no server code yet.
+Repo: `malikbanksnyc/bleek-vision-website` (a local copy is at `~/bleek-vision-website`). It is plain HTML and CSS deployed as a Cloudflare Worker with static assets; today `wrangler.jsonc` has no `main`, so there is no server code yet.
 
 | File | Change |
 | --- | --- |
